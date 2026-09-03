@@ -1,0 +1,9 @@
+<div class="iframe-container my-6">
+    <iframe
+        src="{{ .Get "src" }}"
+        width="{{ .Get "width" | default "100%" }}"
+        height="{{ .Get "height" | default "500px" }}"
+        style="border: none; width: 100%;"
+        allowfullscreen>
+    </iframe>
+</div>
