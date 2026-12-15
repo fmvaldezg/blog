@@ -2,6 +2,7 @@
 title: "¿Dónde mapear antes de que llegue lo peor? Prioridades de OpenStreetMap para la temporada de El Niño"
 date: 2026-12-15
 tags: ["GIS", "Geography", "Open Data", "OpenStreetMap", "El Niño", "Ecuador"]
+draft: true
 summary: "Un mapa semanal de las parroquias del Ecuador con más impacto por las lluvias y menos edificaciones en OpenStreetMap."
 ---
 
