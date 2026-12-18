@@ -36,7 +36,7 @@ Para medir lo primero uso los reportes de eventos de la SNGR y la cobertura de p
 > El [Humanitarian OpenStreetMap Team (HOT)](https://hotosm.org/es/) es una organización internacional sin fines de lucro que promueve el mapeo abierto para la acción humanitaria y el desarrollo. Su Tasking Manager divide un área en cuadrículas para que muchas personas mapeen a la vez sin duplicar esfuerzos.
 {icon="globe"}
 
-El resultado son dos listas: una **reactiva**, con zonas afectadas en las últimas tres semanas, y una de **preparación**, con zonas golpeadas una y otra vez durante la temporada.
+El resultado son dos listas: **recientes**, con zonas afectadas en las últimas tres semanas, y **recurrentes**, con zonas golpeadas una y otra vez durante la temporada.
 
 ## Lo que muestra el corte del 14 de diciembre
 
@@ -48,11 +48,11 @@ Cinco parroquias entraron a la lista esta semana:
 
 | Parroquia | Lista | Edificaciones por mapear |
 | --- | --- | --- |
-| El Salitre (Guayas) | Preparación | 5 889 |
-| Atuntaqui (Imbabura) | Reactiva | 5 594 |
-| Colimes (Guayas) | Reactiva y preparación | 3 441 |
-| Puerto López (Manabí) | Reactiva | 3 323 |
-| Chanduy (Santa Elena) | Preparación | 3 032 |
+| El Salitre (Guayas) | Recurrentes | 5 889 |
+| Atuntaqui (Imbabura) | Recientes | 5 594 |
+| Colimes (Guayas) | Recientes y recurrentes | 3 441 |
+| Puerto López (Manabí) | Recientes | 3 323 |
+| Chanduy (Santa Elena) | Recurrentes | 3 032 |
 
 Atuntaqui es un buen recordatorio de que El Niño no es solo un problema de la costa: las lluvias intensas también afectan a la sierra norte.
 

@@ -36,7 +36,7 @@ To measure the first, I use SNGR event reports and local press coverage. For the
 > The [Humanitarian OpenStreetMap Team (HOT)](https://www.hotosm.org/en/) is an international nonprofit that promotes open mapping for humanitarian action and development. Its Tasking Manager splits an area into a grid so many people can map at once without duplicating effort.
 {icon="globe"}
 
-The result is two lists: a **reactive** list, with areas hit in the last three weeks, and a **preparedness** list, with areas hit again and again during the season.
+The result is two lists: **recent**, with areas hit in the last three weeks, and **recurring**, with areas hit again and again during the season.
 
 ## What the 14 December cut shows
 
@@ -48,11 +48,11 @@ Five parroquias joined the list this week:
 
 | Parroquia | List | Buildings left to map |
 | --- | --- | --- |
-| El Salitre (Guayas) | Preparedness | 5,889 |
-| Atuntaqui (Imbabura) | Reactive | 5,594 |
-| Colimes (Guayas) | Reactive and preparedness | 3,441 |
-| Puerto López (Manabí) | Reactive | 3,323 |
-| Chanduy (Santa Elena) | Preparedness | 3,032 |
+| El Salitre (Guayas) | Recurring | 5,889 |
+| Atuntaqui (Imbabura) | Recent | 5,594 |
+| Colimes (Guayas) | Recent and recurring | 3,441 |
+| Puerto López (Manabí) | Recent | 3,323 |
+| Chanduy (Santa Elena) | Recurring | 3,032 |
 
 Atuntaqui is a good reminder that El Niño is not only a coastal problem: heavy rain also hits the northern highlands.
 
